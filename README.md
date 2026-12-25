@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey all, I'm WalterWaffle 🍃
 
-<!--
-**WalterWaffle/WalterWaffle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer who big on surfing
 
-Here are some ideas to get you started:
+> Hi everyone! Game developer · Go & PostgreSQL · Hebrew & Korean speaker · painting 🎮
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C#
+- TypeScript & Next.js
+- Python & SQL
+- Kotlin
+- HTML & CSS
+- Go & Docker
+- automation
+- CLI design
+- Enjoys cats
+- Collecting hobbies faster than time
+
+_Thanks for stopping by!_
